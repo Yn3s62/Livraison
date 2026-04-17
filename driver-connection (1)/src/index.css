@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --color-brand: #F59E0B;
+  --color-surface: #0C0C0C;
+  --color-panel: #141414;
+  --color-card: #1E1E1E;
+  --color-border: #2D2D2D;
+  --color-muted: #64748B;
+  --color-ink: #E2E8F0;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-ink antialiased;
+  }
+}
+
+.map-grid {
+  background-image: radial-gradient(circle at 2px 2px, #222 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.driver-glow {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.5);
+}
+
+.logo-glow {
+  box-shadow: 0 0 10px #F59E0B;
+}

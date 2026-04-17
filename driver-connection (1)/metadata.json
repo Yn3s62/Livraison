@@ -1,0 +1,8 @@
+{
+  "name": "Driver Connection",
+  "description": "Une plateforme de livraison urgente reliant clients et livreurs en temps réel avec suivi GPS.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
